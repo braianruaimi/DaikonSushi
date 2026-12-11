@@ -1,5 +1,64 @@
 /* ✏️ EDITAR: paleta, radios, sombras y medidas base del tema. */
 :root {
+  --bg: #08140f;
+  --bg-elevated: #102019;
+  --panel: rgba(13, 30, 22, 0.88);
+  --panel-strong: rgba(7, 20, 14, 0.96);
+  --primary: #e5c779;
+  --primary-dark: #b3944b;
+  --text: #fbf7ed;
+  --muted: #b8c5ba;
+  --line: rgba(229, 199, 121, 0.16);
+  --glow: 0 10px 26px rgba(2, 10, 6, 0.34);
+  --glow-soft: 0 14px 36px rgba(2, 10, 6, 0.3);
+  --radius-lg: 28px;
+  --radius-md: 22px;
+  --radius-sm: 16px;
+  --content-width: min(1180px, calc(100vw - 32px));
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --body-accent-top: rgba(229, 199, 121, 0.08);
+  --body-accent-bottom: rgba(32, 113, 69, 0.2);
+  --body-gradient: linear-gradient(180deg, #08140f 0%, #0d2017 54%, #12271c 100%);
+  --surface-gradient: linear-gradient(180deg, #102019, #0c1b13);
+  --surface-backdrop: rgba(3, 14, 8, 0.56);
+  --hero-shell: radial-gradient(circle at top left, rgba(194, 47, 58, 0.22), transparent 36%), radial-gradient(circle at bottom right, rgba(229, 199, 121, 0.1), transparent 32%), linear-gradient(180deg, rgba(12, 35, 23, 0.72), rgba(7, 20, 14, 0.92));
+  --hero-overlay: linear-gradient(90deg, rgba(5, 17, 11, 0.76) 0%, rgba(8, 26, 16, 0.4) 55%, rgba(5, 17, 11, 0.78) 100%), linear-gradient(180deg, rgba(8, 24, 15, 0.12) 0%, rgba(5, 17, 11, 0.68) 100%);
+  --notice-border: rgba(229, 199, 121, 0.3);
+  --notice-shell: radial-gradient(circle at top left, rgba(194, 47, 58, 0.16), transparent 38%), linear-gradient(180deg, rgba(13, 35, 23, 0.96), rgba(8, 24, 15, 0.9));
+  --notice-ring: rgba(229, 199, 121, 0.1);
+  --notice-glow: rgba(194, 47, 58, 0.12);
+  --primary-button-gradient: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.28), transparent 24%), linear-gradient(180deg, #d9555d 0%, #b72f3b 48%, #84232d 100%);
+  --primary-button-ring: rgba(229, 199, 121, 0.4);
+  --primary-button-glow: rgba(183, 47, 59, 0.3);
+  --primary-button-shadow: rgba(91, 25, 30, 0.42);
+  --feature-cta-gradient: linear-gradient(180deg, #102019 0%, #08140f 18%, #9d2935 18%, #c33843 100%);
+  --feature-cta-ring: rgba(229, 199, 121, 0.4);
+  --feature-cta-glow: rgba(183, 47, 59, 0.26);
+  --section-shell: radial-gradient(circle at top left, rgba(32, 113, 69, 0.2), transparent 38%), linear-gradient(180deg, rgba(13, 35, 23, 0.96), rgba(7, 20, 14, 0.98));
+  --promo-shell: radial-gradient(circle at top left, rgba(194, 47, 58, 0.13), transparent 34%), linear-gradient(180deg, rgba(16, 35, 23, 0.97), rgba(7, 20, 14, 0.98));
+  --product-shell: radial-gradient(circle at top left, rgba(194, 47, 58, 0.14), transparent 34%), radial-gradient(circle at bottom right, rgba(32, 113, 69, 0.18), transparent 30%), linear-gradient(135deg, rgba(17, 39, 26, 0.98), rgba(7, 20, 14, 0.98));
+  --event-button-gradient: linear-gradient(135deg, rgba(255, 255, 255, 0.18), transparent 34%), linear-gradient(180deg, #542126 0%, #32171a 28%, #9d2935 58%, #c33843 100%);
+  --event-button-border: rgba(229, 199, 121, 0.38);
+  --update-button-gradient: linear-gradient(180deg, #26764a, #165334);
+  --floating-total-gradient: linear-gradient(180deg, #174b31, #103b27);
+  --lunch-button-border: rgba(255, 191, 92, 0.38);
+  --lunch-button-shell: radial-gradient(circle at top left, rgba(255, 217, 122, 0.16), transparent 50%), linear-gradient(180deg, rgba(69, 45, 10, 0.96), rgba(28, 19, 6, 0.98));
+  --lunch-button-text: #ffe9b2;
+  --lunch-button-hover-text: #fff3cf;
+  --roulette-button-shell: radial-gradient(circle at top left, rgba(255, 92, 92, 0.28), transparent 52%), linear-gradient(180deg, #280204, #090909 58%, #160103 100%);
+  --roulette-button-text: #ff4040;
+  --roulette-hover-text: #ff8b8b;
+  --roulette-card-shell: radial-gradient(circle at top, rgba(194, 47, 58, 0.16), transparent 38%), linear-gradient(180deg, #14251b, #08140f 56%, #201317);
+  --roulette-wheel-shell: conic-gradient(#63000f 0deg 45deg, #0a0a0a 45deg 90deg, #ff1f36 90deg 135deg, #120203 135deg 180deg, #8c061a 180deg 225deg, #050505 225deg 270deg, #ff5264 270deg 315deg, #160103 315deg 360deg);
+  --roulette-needle: #ff3848;
+  --roulette-inner-shell: radial-gradient(circle at 30% 30%, rgba(229, 199, 121, 0.28), transparent 34%), linear-gradient(180deg, #78313a, #102019 70%, #32171a);
+  --roulette-inner-text: #ffe6e6;
+}
+
+:root:not([data-theme="christmas"]) {
   --bg: #09090b;
   --bg-elevated: #111116;
   --panel: rgba(15, 15, 18, 0.82);
@@ -11,14 +70,6 @@
   --line: rgba(255, 255, 255, 0.08);
   --glow: 0 10px 26px rgba(7, 10, 15, 0.22);
   --glow-soft: 0 14px 36px rgba(7, 10, 15, 0.18);
-  --radius-lg: 28px;
-  --radius-md: 22px;
-  --radius-sm: 16px;
-  --content-width: min(1180px, calc(100vw - 32px));
-  --safe-top: env(safe-area-inset-top, 0px);
-  --safe-right: env(safe-area-inset-right, 0px);
-  --safe-bottom: env(safe-area-inset-bottom, 0px);
-  --safe-left: env(safe-area-inset-left, 0px);
   --body-accent-top: rgba(255, 255, 255, 0.04);
   --body-accent-bottom: rgba(255, 0, 60, 0.14);
   --body-gradient: linear-gradient(180deg, #060607 0%, #0d0d11 54%, #121218 100%);
@@ -44,18 +95,25 @@
   --event-button-border: rgba(255, 185, 205, 0.34);
   --update-button-gradient: linear-gradient(180deg, #1b8f5a, #12824a);
   --floating-total-gradient: linear-gradient(180deg, #0b3a27, #07402a);
-  --lunch-button-border: rgba(255, 191, 92, 0.38);
-  --lunch-button-shell: radial-gradient(circle at top left, rgba(255, 217, 122, 0.16), transparent 50%), linear-gradient(180deg, rgba(69, 45, 10, 0.96), rgba(28, 19, 6, 0.98));
-  --lunch-button-text: #ffe9b2;
-  --lunch-button-hover-text: #fff3cf;
-  --roulette-button-shell: radial-gradient(circle at top left, rgba(255, 92, 92, 0.28), transparent 52%), linear-gradient(180deg, #280204, #090909 58%, #160103 100%);
-  --roulette-button-text: #ff4040;
-  --roulette-hover-text: #ff8b8b;
   --roulette-card-shell: radial-gradient(circle at top, rgba(255, 48, 48, 0.14), transparent 38%), linear-gradient(180deg, #140506, #090909 56%, #120405);
-  --roulette-wheel-shell: conic-gradient(#63000f 0deg 45deg, #0a0a0a 45deg 90deg, #ff1f36 90deg 135deg, #120203 135deg 180deg, #8c061a 180deg 225deg, #050505 225deg 270deg, #ff5264 270deg 315deg, #160103 315deg 360deg);
-  --roulette-needle: #ff3848;
   --roulette-inner-shell: radial-gradient(circle at 30% 30%, rgba(255, 110, 110, 0.4), transparent 34%), linear-gradient(180deg, #340308, #090909 70%, #170103);
-  --roulette-inner-text: #ffe6e6;
+}
+
+html[data-theme="christmas"] .theme-default,
+html:not([data-theme="christmas"]) .theme-christmas {
+  display: none !important;
+}
+
+html:not([data-theme="christmas"]) .roulette-modal__title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 /* Tipografía: escala y leading consistente */
@@ -3956,6 +4014,341 @@ product-card__selector select {
 html, body {
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: rgba(0,0,0,0);
+}
+
+/* Christmas edition */
+.holiday-ribbon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  min-height: 32px;
+  padding: 6px 12px;
+  background: linear-gradient(90deg, #6f202b, #9f3038 48%, #6f202b);
+  color: #fff3d4;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-align: center;
+}
+
+.holiday-ribbon span {
+  color: #f0d48b;
+}
+
+html[data-theme="christmas"] .hero__holiday-message {
+  max-width: 46ch;
+  margin: 22px 0 0;
+  color: #f4dfaa;
+  font-family: "Shippori Mincho", serif;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+html[data-theme="christmas"] .hero__holiday-message span {
+  color: #edc86f;
+  margin-right: 5px;
+}
+
+html[data-theme="christmas"] .roulette-button {
+  border-color: rgba(240, 212, 139, 0.65);
+  background: radial-gradient(circle at top left, rgba(229, 199, 121, 0.2), transparent 50%), linear-gradient(135deg, #1d5938, #103320 58%, #6f202b);
+  color: #fff3d4;
+  box-shadow: 0 0 0 1px rgba(229, 199, 121, 0.16), 0 0 16px rgba(229, 199, 121, 0.25), 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="christmas"] .roulette-button:hover,
+html[data-theme="christmas"] .roulette-button:focus-visible {
+  border-color: #ffe2a0;
+  color: #fffaf0;
+  box-shadow: 0 0 0 2px rgba(255, 226, 160, 0.5), 0 0 24px rgba(229, 199, 121, 0.48), 0 14px 30px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme="christmas"] .roulette-button__icon {
+  color: #f3d288;
+  filter: drop-shadow(0 0 6px rgba(243, 210, 136, 0.6));
+}
+
+html[data-theme="christmas"] .roulette-button__label {
+  display: grid;
+  text-align: left;
+  line-height: 1.1;
+  text-shadow: none;
+}
+
+html[data-theme="christmas"] .roulette-button__label small {
+  color: #f3d288;
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+}
+
+html[data-theme="christmas"] .roulette-modal {
+  z-index: 1700;
+  padding: 16px;
+  background: rgba(3, 14, 8, 0.8);
+}
+
+html[data-theme="christmas"] .roulette-modal__card {
+  position: relative;
+  width: min(420px, 100%);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  padding: 24px 18px 20px;
+  border: 1px solid rgba(240, 212, 139, 0.5);
+  border-radius: 24px;
+  background: radial-gradient(circle at 50% 0, rgba(220, 185, 98, 0.15), transparent 38%), linear-gradient(160deg, #173b27, #0b1c13 68%, #351b20);
+  box-shadow: 0 0 0 4px rgba(229, 199, 121, 0.06), 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 30px rgba(229, 199, 121, 0.14);
+}
+
+html[data-theme="christmas"] .roulette-modal__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+html[data-theme="christmas"] .roulette-modal__eyebrow {
+  margin: 0 28px 4px;
+  color: #f0d48b;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+html[data-theme="christmas"] .roulette-modal__title {
+  margin: 0;
+  color: #fff7e6;
+  font-family: "Shippori Mincho", serif;
+  font-size: 1.5rem;
+}
+
+html[data-theme="christmas"] .roulette-modal__subtitle {
+  margin: 5px 0 18px;
+  color: #e5dfce;
+}
+
+html[data-theme="christmas"] .roulette-wheel {
+  border: 3px solid #e8c879;
+  background:
+    radial-gradient(circle at 50% 5%, #fff0ba 0 3px, transparent 4px),
+    radial-gradient(circle at 82% 18%, #fff0ba 0 3px, transparent 4px),
+    radial-gradient(circle at 95% 50%, #fff0ba 0 3px, transparent 4px),
+    radial-gradient(circle at 82% 82%, #fff0ba 0 3px, transparent 4px),
+    radial-gradient(circle at 50% 95%, #fff0ba 0 3px, transparent 4px),
+    radial-gradient(circle at 18% 82%, #fff0ba 0 3px, transparent 4px),
+    radial-gradient(circle at 5% 50%, #fff0ba 0 3px, transparent 4px),
+    radial-gradient(circle at 18% 18%, #fff0ba 0 3px, transparent 4px),
+    conic-gradient(#a52d3a 0deg 45deg, #1d6843 45deg 90deg, #c5444d 90deg 135deg, #145235 135deg 180deg, #a52d3a 180deg 225deg, #1d6843 225deg 270deg, #c5444d 270deg 315deg, #145235 315deg 360deg);
+  box-shadow: 0 0 0 5px #644b25, 0 0 24px rgba(240, 212, 139, 0.45), 0 16px 38px rgba(0, 0, 0, 0.45), inset 0 0 25px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="christmas"] .roulette-wheel::after {
+  border-bottom-color: #ffe1a0;
+  filter: drop-shadow(0 0 8px rgba(255, 218, 132, 0.8)) drop-shadow(0 4px 5px rgba(0, 0, 0, 0.5));
+}
+
+html[data-theme="christmas"] .roulette-wheel__inner {
+  border: 2px solid #e8c879;
+  background: radial-gradient(circle at 35% 20%, #8e3b40, #4a1721 65%, #251018);
+  color: #fff3d4;
+  text-shadow: 0 0 10px rgba(255, 226, 160, 0.6);
+  box-shadow: 0 0 0 4px rgba(17, 47, 29, 0.8), 0 0 20px rgba(229, 199, 121, 0.3), inset 0 2px 12px rgba(255, 255, 255, 0.1);
+}
+
+html[data-theme="christmas"] .roulette-result p {
+  color: #fff3d4;
+  font-weight: 700;
+}
+
+html[data-theme="christmas"] .product-card::after {
+  content: "";
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 4px 4px, #fff4bf 0 1.5px, rgba(255, 215, 107, 0.6) 2px, transparent 4px) left top / 48px 8px repeat-x,
+    radial-gradient(circle at 28px 4px, #ff7b82 0 1.5px, rgba(255, 76, 91, 0.6) 2px, transparent 4px) left top / 48px 8px repeat-x,
+    radial-gradient(circle at 4px 4px, #fff4bf 0 1.5px, rgba(255, 215, 107, 0.6) 2px, transparent 4px) left bottom / 48px 8px repeat-x,
+    radial-gradient(circle at 28px 4px, #ff7b82 0 1.5px, rgba(255, 76, 91, 0.6) 2px, transparent 4px) left bottom / 48px 8px repeat-x,
+    radial-gradient(circle at 4px 4px, #fff4bf 0 1.5px, rgba(255, 215, 107, 0.6) 2px, transparent 4px) left top / 8px 48px repeat-y,
+    radial-gradient(circle at 4px 28px, #8ee8ab 0 1.5px, rgba(82, 219, 136, 0.6) 2px, transparent 4px) left top / 8px 48px repeat-y,
+    radial-gradient(circle at 4px 4px, #fff4bf 0 1.5px, rgba(255, 215, 107, 0.6) 2px, transparent 4px) right top / 8px 48px repeat-y,
+    radial-gradient(circle at 4px 28px, #8ee8ab 0 1.5px, rgba(82, 219, 136, 0.6) 2px, transparent 4px) right top / 8px 48px repeat-y;
+  filter: drop-shadow(0 0 4px rgba(255, 213, 112, 0.9)) drop-shadow(0 0 7px rgba(255, 104, 100, 0.5));
+  box-shadow: inset 0 0 10px rgba(240, 212, 139, 0.25);
+}
+
+html[data-theme="christmas"] .holiday-lights {
+  position: absolute;
+  z-index: 7;
+  top: var(--safe-top);
+  left: 3%;
+  right: 3%;
+  height: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 7px 1%;
+  pointer-events: none;
+}
+
+html[data-theme="christmas"] .holiday-lights::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -3px;
+  left: 0;
+  right: 0;
+  height: 20px;
+  border-bottom: 1px solid rgba(229, 199, 121, 0.72);
+  border-radius: 0 0 50% 50%;
+  filter: drop-shadow(0 1px 4px rgba(229, 199, 121, 0.4));
+}
+
+html[data-theme="christmas"] .holiday-lights__bulb {
+  position: relative;
+  z-index: 1;
+  width: 9px;
+  height: 13px;
+  flex: 0 0 9px;
+  border-radius: 50% 50% 48% 48%;
+  background: radial-gradient(ellipse at 34% 24%, #fff 0 1px, var(--bulb-color) 2px, var(--bulb-color) 62%, transparent 100%);
+  box-shadow: 0 0 7px var(--bulb-color), 0 0 15px var(--bulb-color);
+  animation: christmas-bulb-pulse 1.9s ease-in-out infinite alternate;
+}
+
+html[data-theme="christmas"] .holiday-lights__bulb::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: -5px;
+  left: -4px;
+  width: 17px;
+  height: 17px;
+  background: #fff9db;
+  clip-path: polygon(50% 0, 57% 39%, 100% 50%, 57% 61%, 50% 100%, 43% 61%, 0 50%, 43% 39%);
+  filter: drop-shadow(0 0 4px var(--bulb-color)) drop-shadow(0 0 8px var(--bulb-color));
+  animation: christmas-star-twinkle 1.9s ease-in-out infinite alternate;
+}
+
+html[data-theme="christmas"] .holiday-lights__bulb:nth-child(1) { --bulb-color: #ff3f69; }
+html[data-theme="christmas"] .holiday-lights__bulb:nth-child(2) { --bulb-color: #35d7ff; margin-top: 6px; animation-delay: -0.3s; }
+html[data-theme="christmas"] .holiday-lights__bulb:nth-child(3) { --bulb-color: #f8c94e; }
+html[data-theme="christmas"] .holiday-lights__bulb:nth-child(4) { --bulb-color: #55ef91; margin-top: 6px; animation-delay: -0.6s; }
+html[data-theme="christmas"] .holiday-lights__bulb:nth-child(5) { --bulb-color: #ff3f69; }
+html[data-theme="christmas"] .holiday-lights__bulb:nth-child(6) { --bulb-color: #bd72ff; margin-top: 6px; animation-delay: -0.9s; }
+html[data-theme="christmas"] .holiday-lights__bulb:nth-child(7) { --bulb-color: #35d7ff; }
+html[data-theme="christmas"] .holiday-lights__bulb:nth-child(8) { --bulb-color: #55ef91; margin-top: 6px; animation-delay: -1.2s; }
+html[data-theme="christmas"] .holiday-lights__bulb:nth-child(9) { --bulb-color: #f8c94e; }
+}
+
+html[data-theme="christmas"] body::after {
+  content: "";
+  position: fixed;
+  z-index: 4;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.36;
+  background-image:
+    radial-gradient(circle, rgba(255, 250, 231, 0.9) 0 1px, transparent 1.8px),
+    radial-gradient(circle, rgba(255, 250, 231, 0.65) 0 1.3px, transparent 2px);
+  background-size: 180px 210px, 260px 280px;
+  background-position: 0 0, 40px 30px;
+  animation: christmas-snowfall 16s linear infinite;
+}
+
+html[data-theme="christmas"] body .topbar {
+  background: linear-gradient(180deg, rgba(8, 24, 15, 0.96), rgba(12, 35, 23, 0.86));
+  box-shadow: 0 1px 0 rgba(229, 199, 121, 0.12);
+}
+
+html[data-theme="christmas"] body .hero {
+  border-color: rgba(229, 199, 121, 0.24);
+  box-shadow: 0 24px 70px rgba(2, 10, 6, 0.28), inset 0 0 70px rgba(32, 113, 69, 0.08);
+}
+
+html[data-theme="christmas"] body .hero__content > .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid rgba(229, 199, 121, 0.34);
+  border-radius: 999px;
+  background: rgba(10, 33, 21, 0.72);
+  color: #f0d48b;
+  letter-spacing: 0.12em;
+}
+
+html[data-theme="christmas"] body .brand {
+  position: relative;
+  width: max-content;
+}
+
+html[data-theme="christmas"] body .brand__holiday-hat {
+  position: absolute;
+  z-index: 1;
+  top: -32px;
+  right: -11px;
+  width: 34px;
+  height: 30px;
+  transform: rotate(12deg);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.45));
+}
+
+html[data-theme="christmas"] body .daikon-chat__icon {
+  position: relative;
+}
+
+html[data-theme="christmas"] body .daikon-chat__holiday-hat {
+  position: absolute;
+  z-index: 1;
+  top: -3px;
+  right: -2px;
+  width: 23px;
+  height: 20px;
+  transform: rotate(12deg);
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.65));
+}
+
+html[data-theme="christmas"] body .hero__notice-item {
+  border-color: rgba(229, 199, 121, 0.18);
+  background: rgba(32, 82, 52, 0.28);
+}
+
+html[data-theme="christmas"] body .hero__panel,
+html[data-theme="christmas"] body .hero__stats div,
+html[data-theme="christmas"] body .product-card,
+html[data-theme="christmas"] body .toolbar,
+html[data-theme="christmas"] body .cart-drawer {
+  border-color: rgba(229, 199, 121, 0.14);
+}
+
+@keyframes christmas-snowfall {
+  to {
+    background-position: 0 210px, 40px 310px;
+  }
+}
+
+@keyframes christmas-bulb-pulse {
+  from {
+    filter: brightness(0.85);
+  }
+  to {
+    filter: brightness(1.25);
+  }
+}
+
+@keyframes christmas-star-twinkle {
+  from {
+    opacity: 0.5;
+    transform: scale(0.62) rotate(0deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.12) rotate(45deg);
+  }
 }
 
 /* Ensure safe-area paddings are applied on iOS fullscreen */

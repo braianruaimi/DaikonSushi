@@ -1,4 +1,4 @@
-const SW_VERSION = "20261102-promo-noviembre-5";
+const SW_VERSION = "20261211-navidad-6";
 const CACHE_NAME = "daikon-sushi-" + SW_VERSION;
 const APP_SHELL = [
   "./",
@@ -7,6 +7,7 @@ const APP_SHELL = [
   `style.css?v=${SW_VERSION}`,
   `app.js?v=${SW_VERSION}`,
   "manifest.json",
+  "manifest-default.json",
   "assets/almuerzo/promo almuerzo.jpg",
   "assets/almuerzo/abrimos al mediodia.jpg",
   "assets/almuerzo/almuerzo abierto.jpg",

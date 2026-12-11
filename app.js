@@ -8,10 +8,11 @@ const WA_NUMBER = "2213039649";
 
 // ✏️ EDITAR: cambiar simbolo de moneda si el negocio lo necesita.
 const CURRENCY = "$";
-const APP_VERSION = "20261102-promo-noviembre-5";
+const APP_VERSION = "20261211-navidad-6";
 const ACTIVE_THEME = document.documentElement.dataset.theme || "default";
 const THEME_COLORS = {
   default: "#171a1f",
+  christmas: "#10251b",
 };
 const CHAT_TRANSITION_MS = 240;
 const CART_TRANSITION_MS = 320;
@@ -55,6 +56,12 @@ function syncThemeChrome() {
   const themeMeta = document.querySelector('meta[name="theme-color"]');
   if (themeMeta) {
     themeMeta.setAttribute("content", themeColor);
+  }
+  if (ACTIVE_THEME !== "christmas") {
+    document.title = "Daikon Sushi Delivery";
+    document.querySelector('meta[name="description"]').setAttribute("content", "Daikon Sushi Delivery. Sushi fresco, rolls intensos y delivery veloz con una estética cyberpunk japonesa.");
+    document.querySelector('link[rel="manifest"]').setAttribute("href", "manifest-default.json");
+    document.querySelector("#rouletteButton").setAttribute("aria-label", "Girar la ruleta - elegir promo");
   }
 }
 
